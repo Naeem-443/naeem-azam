@@ -1,0 +1,6 @@
+{
+  "name": "AI MASTER HUB — Studio, CMS & Admin Suite",
+  "description": "Next-generation AI video generator, ads studio, and full CMS with Web Hosting & Live Website Management Studio, in-browser file manager, zero-downtime deployments, custom domains, and backup disaster recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
